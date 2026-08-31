@@ -1,0 +1,8 @@
+[submodule "aur-necromancer"]
+	path = aur-necromancer
+	url = https://github.com/carrolldant-glitch/aur-necromancer.git
+	branch = main
+[submodule "devpkgcheck"]
+	path = devpkgcheck
+	url = https://github.com/carrolldant-glitch/devpkgcheck.git
+	branch = main
